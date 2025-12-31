@@ -25,6 +25,13 @@
 	</properties>
   <dependencies>
 
+    <!-- Spring Core (IoC container, BeanFactory, ApplicationContext) -->
+    <dependency>
+      <groupId>org.springframework</groupId>
+      <artifactId>spring-context</artifactId>
+      <version>6.1.12</version>
+    </dependency>
+
   </dependencies>
 	<build>
 
